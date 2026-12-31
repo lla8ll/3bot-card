@@ -1,0 +1,38 @@
+{
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "appVersion": "1.0.0",
+  "appVersionCode": 1,
+  "appVersionName": "1.0.0",
+  "backgroundColor": "#07112E",
+  "display": "standalone",
+  "enableNotifications": false,
+  "enableSiteSettingsShortcut": true,
+  "fallbackType": "customtabs",
+  "features": {},
+  "fullScopeUrl": "https://3bot.dev/MyID/",
+  "generatorApp": "bubblewrap-cli",
+  "host": "3bot.dev",
+  "iconUrl": "https://3bot.dev/MyID/icon-512.png",
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "launcherName": "بطاقة",
+  "maskableIconUrl": "https://3bot.dev/MyID/icon-512.png",
+  "minSdkVersion": 24,
+  "name": "بطاقة",
+  "navigationColor": "#07112E",
+  "navigationColorDark": "#07112E",
+  "orientation": "portrait",
+  "packageId": "dev.threebot.card",
+  "shortcuts": [],
+  "signingKey": {
+    "alias": "card",
+    "path": "./android.keystore"
+  },
+  "splashScreenFadeOutDuration": 300,
+  "startUrl": "/MyID/",
+  "themeColor": "#07112E",
+  "themeColorDark": "#07112E",
+  "webManifestUrl": "https://3bot.dev/MyID/manifest.webmanifest"
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "dev.threebot.card",
+      "sha256_cert_fingerprints": [
+        "C8:41:F8:45:C2:16:EC:8E:B8:53:9F:E7:7E:5A:21:6C:01:43:7B:51:D2:92:32:C1:F8:1F:8B:67:D0:7B:B8:AC"
+      ]
+    }
+  }
+]
